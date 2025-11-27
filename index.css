@@ -1,0 +1,206 @@
+body {
+  background-color: #1f2937;
+  margin: 0;
+}
+hr {
+  margin-top: 10px;
+  background-color: #2f3e53;
+  border: none;
+  height: 1px;
+}
+.conteiner {
+  display: flex;
+  flex-direction: column;
+  text-align: start;
+  margin: 30px 100px 0px 50px;
+}
+.main-title {
+  margin-top: 0;
+  margin-bottom: 0;
+  color: white;
+  font-size: 60px;
+}
+.title {
+  margin-top: 0;
+  margin-bottom: 0;
+  color: #4adf86;
+  font-size: 50px;
+}
+.subtitle {
+  margin-top: 40px;
+  color: #d5d4d8;
+  font-size: 20px;
+}
+
+button {
+  cursor: pointer;
+  margin: 51px 0px 35px 0px;
+  background-color: #4adf86;
+  width: 244px;
+  padding: 10px 15px;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: large;
+  font-weight: bold;
+}
+
+.output {
+  display: flex;
+  flex-direction: row;
+  text-align: center;
+  justify-content: center;
+}
+.light-color {
+  font-size: 20px;
+  text-align: center;
+  justify-content: center;
+  margin: 35px;
+  color: #4adf86;
+  background-color: #273549;
+  height: 39px;
+  width: 360px;
+  padding: 10px 50px;
+  border-radius: 6px;
+  align-items: center;
+  text-align: center;
+  padding-right: 60px;
+  position: relative;
+}
+
+#lengthInput {
+  margin: 5px auto 20px auto;
+  width: 80px;
+  height: 50px;
+  text-align: center;
+  border-radius: 6px;
+  font-weight: bold;
+  font-size:x-large;
+  color: white;
+  background-color: #4adf86;
+}
+
+.copy {
+  width: auto;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  padding: 10px 12px;
+  border: none;
+  outline: none;
+  cursor: pointer;
+}
+
+.copy:active {
+  background-color: #348e58;
+}
+
+.copy:disabled {
+  background: #f1f1f1;
+  color: #333333;
+  cursor: not-allowed;
+}
+
+/* style the password box with AI to make the copy button inside the output field*/
+
+.password-box {
+  position: relative;
+}
+
+.password-box .copy {
+  position: absolute;
+  right: 40px;
+  bottom: 10px;
+}
+
+/* style the first check box */
+
+/* From Uiverse.io by risabbir */
+.checkbox-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100%;
+  margin: 0;
+}
+
+.checkbox {
+  display: none;
+}
+
+.checkbox-label {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  cursor: pointer;
+}
+
+.checkbox-flip {
+  width: 60px;
+  height: 60px;
+  perspective: 1000px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  transition: transform 0.4s ease;
+}
+
+.checkbox-front,
+.checkbox-back {
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 12px;
+  backface-visibility: hidden;
+  transition: transform 0.3s ease;
+}
+
+.checkbox-front {
+  background: linear-gradient(135deg, #ff6347, #f76c6c);
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  transform: rotateY(0deg);
+}
+
+.checkbox-back {
+  background: linear-gradient(135deg, #36b54a, #00c1d4);
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  transform: rotateY(180deg);
+}
+
+.checkbox-wrapper:hover .checkbox-flip {
+  transform: scale(1.1);
+  transition: transform 0.4s ease-out;
+}
+
+.checkbox:checked + .checkbox-label .checkbox-front {
+  transform: rotateY(180deg);
+}
+
+.checkbox:checked + .checkbox-label .checkbox-back {
+  transform: rotateY(0deg);
+}
+
+.checkbox:focus + .checkbox-label .checkbox-flip {
+  box-shadow: 0 0 15px rgba(54, 181, 73, 0.7), 0 0 20px rgba(0, 193, 212, 0.4);
+  transition: box-shadow 0.3s ease;
+}
+
+.icon-path {
+  stroke: white;
+  stroke-width: 2;
+  fill: transparent;
+}
+/* end */
+
+.settings {
+  color: white;
+  font-size: larger;
+  font-weight: bold;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+}

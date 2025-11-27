@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<!-- Ability to set password length  -->
+<!-- add "copy-on-click"-->
+<!-- Toggle "symbols" and "numbers" on/off-->
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>password generator</title>
+    <script src="index.js" defer></script>
+    <link rel="stylesheet" href="index.css">
+    <link rel="icon" href="/image/1000913.png">
+</head>
+
+<body>
+    <div class="conteiner">
+        <div class="text">
+            <h1 class="main-title">Generate a</h1>
+            <h1 class="title">random password</h1>
+            <p class="subtitle">Never use an and insecure password again.</p>
+        </div>
+        <button onclick="generate()">Generate passwords</button>
+        <!-- settings from Ai Chat gpt-->
+         <!-- password lenth with chat gpt and style from Tailwind -->
+          <!-- ======================================================== -->
+        <label class="password-text settings">Password length</label>
+        <input  type="number" id="lengthInput" min="4" max="30" value="15">
+        <!-- ====================================================================================== -->
+
+
+        
+
+
+        <!-- ====================================================================================== -->
+        <div class="settings">
+
+            <!-- firs check box with uiverse to try  -->
+            <!-- <label><input type="checkbox" id="uppercase" checked> Uppercase</label> -->
+
+            <!-- From Uiverse.io by risabbir -->
+            <div class="checkbox-container">
+                <div class="checkbox-wrapper">
+                    <input class="checkbox" id="uppercase" type="checkbox" checked />
+                    <label class="checkbox-label" for="uppercase">
+                        <div class="checkbox-flip">
+                            <div class="checkbox-front">
+                                <svg fill="white" height="32" width="32" viewBox="0 0 24 24"
+                                    xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M19 13H12V19H11V13H5V12H11V6H12V12H19V13Z" class="icon-path"></path>
+                                </svg>
+                            </div>
+                            <div class="checkbox-back">
+                                <svg fill="white" height="32" width="32" viewBox="0 0 24 24"
+                                    xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M9 19l-7-7 1.41-1.41L9 16.17l11.29-11.3L22 6l-13 13z" class="icon-path">
+                                    </path>
+                                </svg>
+                            </div>
+                        </div>
+                    </label>
+                    <span class="checkbox-text">Uppercase</span>
+
+                </div>
+            </div>
+
+
+            <!-- =================================== -->
+            <!-- <label><input type="checkbox" id="lowercase" checked> Lowercase</label> -->
+            <div class="checkbox-container">
+                <div class="checkbox-wrapper">
+                    <input class="checkbox" id="lowercase" type="checkbox" checked />
+                    <label class="checkbox-label" for="lowercase">
+                        <div class="checkbox-flip">
+                            <div class="checkbox-front">
+                                <svg fill="white" height="32" width="32" viewBox="0 0 24 24"
+                                    xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M19 13H12V19H11V13H5V12H11V6H12V12H19V13Z" class="icon-path"></path>
+                                </svg>
+                            </div>
+                            <div class="checkbox-back">
+                                <svg fill="white" height="32" width="32" viewBox="0 0 24 24"
+                                    xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M9 19l-7-7 1.41-1.41L9 16.17l11.29-11.3L22 6l-13 13z" class="icon-path">
+                                    </path>
+                                </svg>
+                            </div>
+                        </div>
+                    </label>
+                    <span class="checkbox-text">Lowercase</span>
+
+                </div>
+            </div>
+
+
+            <!-- =================================== -->
+            <!-- <label><input type="checkbox" id="numbers" checked> Numbers</label> -->
+            <div class="checkbox-container">
+                <div class="checkbox-wrapper">
+                    <input class="checkbox" id="numbers" type="checkbox" checked />
+                    <label class="checkbox-label" for="numbers">
+                        <div class="checkbox-flip">
+                            <div class="checkbox-front">
+                                <svg fill="white" height="32" width="32" viewBox="0 0 24 24"
+                                    xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M19 13H12V19H11V13H5V12H11V6H12V12H19V13Z" class="icon-path"></path>
+                                </svg>
+                            </div>
+                            <div class="checkbox-back">
+                                <svg fill="white" height="32" width="32" viewBox="0 0 24 24"
+                                    xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M9 19l-7-7 1.41-1.41L9 16.17l11.29-11.3L22 6l-13 13z" class="icon-path">
+                                    </path>
+                                </svg>
+                            </div>
+                        </div>
+                    </label>
+                    <span class="checkbox-text">Numbers</span>
+
+                </div>
+            </div>
+
+            <!-- =================================== -->
+            <!-- <label><input type="checkbox" id="symbols" checked> Symbols</label> -->
+            <div class="checkbox-container">
+                <div class="checkbox-wrapper">
+                    <input class="checkbox" id="symbols" type="checkbox" checked />
+                    <label class="checkbox-label" for="symbols">
+                        <div class="checkbox-flip">
+                            <div class="checkbox-front">
+                                <svg fill="white" height="32" width="32" viewBox="0 0 24 24"
+                                    xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M19 13H12V19H11V13H5V12H11V6H12V12H19V13Z" class="icon-path"></path>
+                                </svg>
+                            </div>
+                            <div class="checkbox-back">
+                                <svg fill="white" height="32" width="32" viewBox="0 0 24 24"
+                                    xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M9 19l-7-7 1.41-1.41L9 16.17l11.29-11.3L22 6l-13 13z" class="icon-path">
+                                    </path>
+                                </svg>
+                            </div>
+                        </div>
+                    </label>
+                    <span class="checkbox-text">symbols</span>
+
+                </div>
+            </div>
+            <!-- =================================== -->
+        </div>
+
+    </div>
+    <hr>
+    <div class="output">
+        <div class="password-box">
+            <p class="light-color password-generated-one" id="outone-el"></p>
+            <!-- first copy button from how to make copy button from dcode chanel on youtube-->
+            <button type="button" class="copy" data-copy=".password-generated-one">
+                <ion-icon name="copy-outline" class="copy-icon"></ion-icon>
+                <span class="copy-label"></span>
+            </button>
+
+        </div>
+
+        <div class="password-box">
+            <p class="light-color password-generated-two" id="outtwo-el" password-generated-two></p>
+            <!-- secound copy button -->
+            <button type="button" class="copy" data-copy=".password-generated-two">
+                <ion-icon name="copy-outline" class="copy-icon"></ion-icon>
+                <span class="copy-label"></span>
+            </button>
+
+        </div>
+
+
+    </div>
+    </div>
+
+
+
+
+    <!-- icon coppy -->
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+</body>
+
+</html>
